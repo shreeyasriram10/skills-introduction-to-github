@@ -1,16 +1,20 @@
-# Introduction to GitHub
+# Introduction to GitHub — GitHub Skills exercise
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+My working copy of the official [GitHub Skills](https://skills.github.com/) course **Introduction to GitHub**, an interactive exercise driven by GitHub Actions.
 
-Hey shreeyasriram10!
+## What the course covers
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+- Creating a branch
+- Committing a file
+- Opening a pull request
+- Merging a pull request
 
-Remember, it's self-paced so feel free to take a break! ☕️
+## How it works
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/shreeyasriram10/skills-introduction-to-github/issues/1)
+The exercise lives in this repository's issues. Each step is checked automatically by the workflows in [`.github/workflows`](.github/workflows), which post the next instruction once a step is complete.
+
+[![Go to exercise](https://img.shields.io/badge/Go%20to%20exercise-%E2%86%92-1f883d?style=flat-square&logo=github)](https://github.com/shreeyasriram10/skills-introduction-to-github/issues/1)
 
 ---
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+Course content © GitHub, released under the [MIT License](LICENSE) · Repository maintained by [Shreeya S](https://github.com/shreeyasriram10)
